@@ -6,7 +6,7 @@
 
     lx download --watch task-id
 
-### 和#1类似，但是希望使用过滤条件匹配（而非精确匹配，如任务id，URL）：
+### 和#1类似，但是希望使用过滤条件匹配（而非如任务id或者URL这样的精确匹配）：
 
     lx download --watch-present --all
     lx download --watch-present --category=todo
