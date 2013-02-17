@@ -2,17 +2,17 @@
 
 # 几种典型的用法
 
-1. 某些任务在服务器端的状态是正在下载，希望进程能一直监视任务状态，直到任务的状态为完成。下载完后进程退出。
+### 某些任务在服务器端的状态是正在下载，希望进程能一直监视任务状态，直到任务的状态为完成。下载完后进程退出。
 
     lx download --watch task-id
 
-2. 和#1类似，但是希望使用过滤条件匹配（而非精确匹配，如任务id，URL）：
+### 和#1类似，但是希望使用过滤条件匹配（而非精确匹配，如任务id，URL）：
 
     lx download --watch-present --all
     lx download --watch-present --category=todo
     lx download --watch-present keyword...
 
-3. 持续监视任务列表。下载所有符合条件的任务（包括新任务和旧任务）。进程永远不会退出（除非抛错了）。
+### 持续监视任务列表。下载所有符合条件的任务（包括新任务和旧任务）。进程永远不会退出（除非抛错了）。
 
     lx download --watch --all
     lx download --watch --category=todo
@@ -26,8 +26,7 @@
 
 3. 可以使用--watch-interval参数设置查询的间隔时间：
 
-    lx download --watch --watch-interval=3m --all
-    lx download --watch --watch-interval=1h --all
+    lx download --watch --watch-interval=30m --all
 
 4. 改动很大，基本没经过测试，设计上的细节问题肯定也很多，有问题请随时报告。
 
