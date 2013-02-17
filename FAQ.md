@@ -1,5 +1,5 @@
 
-
 Q. SSH连接断掉关闭后，后续下载任务未执行。
+
 A. 参考issue #24, #51, #68, #151, #177。因为链接断掉之后，lx进程就被杀掉了。建议使用[GNU Screen](http://www.gnu.org/software/screen/)来运行脚本。
 
