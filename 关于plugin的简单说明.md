@@ -10,7 +10,7 @@
 * lixian_plugins/parsers
 * lixian_plugins/filters
 
-注意：文件名需要是不以_开头的合法的python module文件名。技术上说，文件无论放在上述目录中的哪一个，效果都是一样的。
+注意：文件名需要是**不以_开头**的**合法的python module**文件名。技术上说，文件无论放在上述目录中的哪一个，效果都是一样的。
 
 ## 功能
 
